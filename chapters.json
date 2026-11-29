@@ -3,5 +3,10 @@
     "id": "prologue",
     "title": "Пролог",
     "file": "chapters/prologue.txt"
+  },
+  {
+    "id": "chapter-1",
+    "title": "Глава 1. Неизбежное",
+    "file": "chapters/chapter-1.txt"
   }
 ]
