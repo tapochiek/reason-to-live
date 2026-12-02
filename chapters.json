@@ -8,5 +8,10 @@
     "id": "chapter-1",
     "title": "Глава 1. Неизбежное",
     "file": "chapters/chapter-1.txt"
+  },
+  {
+    "id": "chapter-2",
+    "title": "Глава 2. Рука помощи",
+    "file": "chapters/chapter-2.txt"
   }
 ]
